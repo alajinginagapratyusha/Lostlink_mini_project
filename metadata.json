@@ -1,0 +1,6 @@
+{
+  "name": "LOSTLINK – Cloud-Based Smart Lost and Found Management System",
+  "description": "Centralized smart lost and found platform connecting owners and finders with intelligent matching, secure claims, and real-time recovery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
